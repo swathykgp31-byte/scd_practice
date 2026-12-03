@@ -95,6 +95,20 @@ scd3_df = joined_df.select(
 )
 
 scd3_df.orderBy("ProductID").show()
++---------+-----------------+-----------+----------------+-----+-------------+------------+----------------+
+|ProductID|ProductName      |Category   |PreviousCategory|Price|PreviousPrice|Supplier    |PreviousSupplier|
++---------+-----------------+-----------+----------------+-----+-------------+------------+----------------+
+|101      |Wireless Mouse   |Electronics|NULL            |699  |799          |TechSource  |NULL            |
+|102      |Office Chair     |Furniture  |NULL            |4500 |NULL         |ComfortWorks|NULL            |
+|103      |Notebook Set     |Stationery |NULL            |150  |NULL         |PaperPlus   |NULL            |
+|104      |LED Monitor      |Electronics|NULL            |9500 |NULL         |VisionTech  |TechSource      |
+|105      |Standing Desk    |Furniture  |NULL            |12000|NULL         |ComfortWorks|NULL            |
+|106      |Backpack         |Travel     |Accessories     |1200 |NULL         |UrbanGear   |NULL            |
+|107      |Water Bottle     |Accessories|NULL            |350  |NULL         |UrbanGear   |NULL            |
+|108      |Desk Lamp        |Furniture  |NULL            |749  |899          |ComfortWorks|NULL            |
+|109      |Bluetooth Speaker|Electronics|NULL            |2500 |NULL         |TechSource  |NULL            |
+|110      |Notebook Cover   |Stationery |NULL            |99   |NULL         |PaperPlus   |NULL            |
++---------+-----------------+-----------+----------------+-----+-------------+------------+----------------+
 
 
 

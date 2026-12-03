@@ -79,4 +79,18 @@ WHERE ProductID = 101;
  --         It cannot reliably answer questions about arbitrary historical dates or multiple past changes.
 
 
+ProductID | productName | Category | Previous_Category | Price | Previous_Price | Supplier | Previous_Supplier
+101	Wireless Mouse	Electronics		699.00	799.00	TechSource	
+102	Office Chair	Furniture		4500.00		ComfortWorks	
+103	Notebook Set	Stationery		150.00		PaperPlus	
+104	LED Monitor	Electronics		9500.00		VisionTech	TechSource
+105	Standing Desk	Furniture		12000.00		ComfortWorks	
+106	Backpack	Accessories	Accessories	1200.00		UrbanGear	
+107	Water Bottle	Accessories		350.00		UrbanGear	
+108	Desk Lamp	Furniture		749.00	899.00	ComfortWorks	
+109	Bluetooth Speaker	Electronics		2500.00		TechSource	
+110	Notebook Cover	Stationery		99.00		PaperPlus	
+							
+							
+
 
